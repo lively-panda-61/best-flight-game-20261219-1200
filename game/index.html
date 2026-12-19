@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen Coast Courier — archipelago mail flight</title>
+<link rel="stylesheet" href="css/cockpit.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game-canvas" width="1280" height="720"></canvas>
+
+  <section id="menu-overlay" class="overlay">
+    <div class="menu-card">
+      <p class="menu-kicker">LUMEN FIELD · PORT LUMEN · EST. MAIL ROUTE 7</p>
+      <h1>Lumen Coast<br>Courier</h1>
+      <p class="menu-lede">Fly the mail round over a crescent of islands: climb out of
+        Lumen Field, thread seven glowing gates, parachute the crate onto Kite Island,
+        then bring her home and land on runway 36. Watch fuel, hull and the stall.</p>
+      <div class="menu-sortie">
+        <span>✈ 7 ring gates</span><span>📦 1 mail drop</span>
+        <span>🛬 1 runway landing</span><span>⛽ fuel + hull matter</span>
+      </div>
+      <button id="start-button" type="button">Start the mail round</button>
+      <div id="controls-grid" class="controls-grid"></div>
+      <p class="menu-foot">Keyboard + mouse · C cockpit view · T time of day · P pause</p>
+    </div>
+  </section>
+
+  <section id="pause-overlay" class="overlay hidden">
+    <div class="menu-card small">
+      <h2>Paused</h2>
+      <p>The mail can wait a moment. Press P or tap to keep flying.</p>
+      <button id="resume-button" type="button">Resume flight</button>
+    </div>
+  </section>
+
+  <section id="end-overlay" class="overlay hidden">
+    <div class="menu-card small">
+      <p class="menu-kicker" id="end-kicker">SORTIE COMPLETE</p>
+      <h2 id="end-title">Mail delivered</h2>
+      <p id="end-detail"></p>
+      <div id="end-stats" class="end-stats"></div>
+      <button id="again-button" type="button">Fly it again (R)</button>
+    </div>
+  </section>
+
+  <div id="toast" class="hidden" role="status"></div>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
